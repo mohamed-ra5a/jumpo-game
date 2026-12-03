@@ -1,57 +1,41 @@
 # Jumpo Game
 
-## Image of the Game
+## Images of the Game
 
-<img width="476" height="270" alt="jumpo 11 " src="https://github.com/user-attachments/assets/ee475d88-614d-4291-88b2-ff8a744d7d2e" />
-
-
-## Game Description
-
-Jumpo is a 2D platformer game where you guide your character through a level and try to reach the end safely. The main objective is to avoid falling into holes or touching dangerous enemies while exploring the map and collecting coins.
-
-The game was made using **Godot Engine** and serves as a learning project for understanding the fundamentals of 2D game development. Through building Jumpo, I practiced creating character movement, handling collisions, designing levels, and implementing basic gameplay mechanics.
-## code url: 
-"https://github.com/mohamed-ra5a/jumpo-game"
+<img width="481" height="271" alt="jumpo 1 " src="https://github.com/user-attachments/assets/4465d78c-948f-4138-bfff-0e75267a0bcd" />
 
 
-## Playable Version
 
-Play the game here:"https://mohamed-ra5a.itch.io/jumpogame"
+## Game description: 
+2d Godot game consist of a animated player and the main aim of that player is reaching to the ending point safely without touching one the dangerous enemies or falling in holes with collecting the highest amount of coins. 
+## playable version: 
+"https://mohamed-ra5a.itch.io/jumpogame" 
+## code URL: 
+"https://github.com/mohamed-ra5a/jumpo-game" 
+
 
 
 
 
 ## How to Play
 
-### Controls
+controls 
+1- right: right arrow key 
+2- left: left arrow key 
+3- jumping: space bar. 
 
-* **Move Left:** Left Arrow Key
-* **Move Right:** Right Arrow Key
-* **Jump:** Space Bar
 
-### Objective
+# goals of game 
+reaching the ending point 
+keep collecting the pickups 
+avoid touching the dangerous enemies. 
 
-* Reach the end of the level.
-* Avoid falling into holes.
-* Stay away from dangerous enemies.
-* Collect coins while exploring the level.
+## used tools for building 
+programming language: GD SCRIPT
+ENGINE : Godot. 
+Pixel adventure 
 
-## Technologies and Tools Used
-
-* Godot Engine
-* GDScript
-* 2D Physics System
-
-## Features
-
-* Basic 2D player movement
-* Jump mechanics with gravity
-* Coin collection system
-* Simple platform level design
-* Obstacles such as holes and enemies
 
 ## Inspiration
 
-The project was inspired by classic 2D platform games where players navigate through levels while avoiding hazards and reaching the goal.
-
-I created Jumpo to learn the basics of game development in Godot, including movement systems, collision handling, and level creation. The project gave me practical experience building and experimenting with these core mechanics.
+jumpo  game was perfect for me as a beginner  in game development field for learning basics on Godot engine and forced me to start learning a programming language to be able to control the game and the player by simple orders 
